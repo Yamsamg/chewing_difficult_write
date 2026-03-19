@@ -1,0 +1,25 @@
+rank,variable,aggregated_importance,model,model_label
+1,LQ4_00,0.2138637562191819,random_forest,Random Forest
+2,BP1,0.1937019237246183,random_forest,Random Forest
+3,O_chew_d,0.08290793526826809,random_forest,Random Forest
+4,sleep_short,0.0763242587732149,random_forest,Random Forest
+5,sex,0.0544156146110366,random_forest,Random Forest
+6,BM8,0.0524098154894882,random_forest,Random Forest
+7,OR1,0.0318934406206148,random_forest,Random Forest
+8,spouse_cohab,0.0297045639555073,random_forest,Random Forest
+9,BM14,0.0280970119237033,random_forest,Random Forest
+10,educ_3cat,0.0274487112096251,random_forest,Random Forest
+11,DI2_dg,0.026147745857756102,random_forest,Random Forest
+12,O_pain,0.0211940657507078,random_forest,Random Forest
+13,age,0.0207427279524695,random_forest,Random Forest
+14,ho_incm_3cat,0.0185236156346969,random_forest,Random Forest
+15,O_TC_cat,0.0178542526064594,random_forest,Random Forest
+16,alcohol_current,0.0178314857325287,random_forest,Random Forest
+17,bmi_4cat,0.0171572503240692,random_forest,Random Forest
+18,smoker_yes,0.014645641267012701,random_forest,Random Forest
+19,dm_yes,0.0126820053448169,random_forest,Random Forest
+20,pa_aerobic,0.0094186310609399,random_forest,Random Forest
+21,MO4_00,0.0089062760181389,random_forest,Random Forest
+22,htn_yes,0.0082471828723954,random_forest,Random Forest
+23,denture_use,0.0080257762131644,random_forest,Random Forest
+24,town_t,0.0078563115695829,random_forest,Random Forest

@@ -1,0 +1,25 @@
+rank,variable,aggregated_abs_coefficient,model,model_label
+1,BP1,2.929597656808026,penalized_logistic,Penalized Logistic Regression
+2,LQ4_00,1.1644353416658082,penalized_logistic,Penalized Logistic Regression
+3,educ_3cat,0.9545103686586596,penalized_logistic,Penalized Logistic Regression
+4,BM8,0.8042959622048057,penalized_logistic,Penalized Logistic Regression
+5,sleep_short,0.7262583032756863,penalized_logistic,Penalized Logistic Regression
+6,OR1,0.5877883900218295,penalized_logistic,Penalized Logistic Regression
+7,smoker_yes,0.5461722618690129,penalized_logistic,Penalized Logistic Regression
+8,sex,0.5147627641960859,penalized_logistic,Penalized Logistic Regression
+9,O_chew_d,0.3880560494470739,penalized_logistic,Penalized Logistic Regression
+10,ho_incm_3cat,0.3266205672052281,penalized_logistic,Penalized Logistic Regression
+11,bmi_4cat,0.3091328681463106,penalized_logistic,Penalized Logistic Regression
+12,DI2_dg,0.29755853166273705,penalized_logistic,Penalized Logistic Regression
+13,BM14,0.2754518891167645,penalized_logistic,Penalized Logistic Regression
+14,spouse_cohab,0.2085307770016819,penalized_logistic,Penalized Logistic Regression
+15,O_TC_cat,0.1920718661720199,penalized_logistic,Penalized Logistic Regression
+16,alcohol_current,0.17903863548010768,penalized_logistic,Penalized Logistic Regression
+17,MO4_00,0.1496380016164398,penalized_logistic,Penalized Logistic Regression
+18,pa_aerobic,0.1385014699972607,penalized_logistic,Penalized Logistic Regression
+19,dm_yes,0.13741162222469971,penalized_logistic,Penalized Logistic Regression
+20,O_pain,0.1358384679508019,penalized_logistic,Penalized Logistic Regression
+21,htn_yes,0.1336983460364229,penalized_logistic,Penalized Logistic Regression
+22,age,0.1014603983430139,penalized_logistic,Penalized Logistic Regression
+23,denture_use,0.054683280909697894,penalized_logistic,Penalized Logistic Regression
+24,town_t,0.0,penalized_logistic,Penalized Logistic Regression

@@ -1,0 +1,25 @@
+rank,variable,aggregated_importance,model,model_label
+1,LQ4_00,0.2682590648982214,decision_tree,Decision Tree
+2,BP1,0.1920684500389019,decision_tree,Decision Tree
+3,sleep_short,0.1381700344351949,decision_tree,Decision Tree
+4,educ_3cat,0.072509670004389,decision_tree,Decision Tree
+5,O_chew_d,0.0704662031914009,decision_tree,Decision Tree
+6,sex,0.0508174101852284,decision_tree,Decision Tree
+7,age,0.036036971857143,decision_tree,Decision Tree
+8,O_TC_cat,0.0285766472686575,decision_tree,Decision Tree
+9,spouse_cohab,0.0285439573676922,decision_tree,Decision Tree
+10,bmi_4cat,0.0260083932145616,decision_tree,Decision Tree
+11,OR1,0.019663863797384,decision_tree,Decision Tree
+12,BM14,0.019084690497819502,decision_tree,Decision Tree
+13,smoker_yes,0.011048920188695,decision_tree,Decision Tree
+14,dm_yes,0.0099428314389383,decision_tree,Decision Tree
+15,BM8,0.0097775478798979,decision_tree,Decision Tree
+16,town_t,0.0097073913269092,decision_tree,Decision Tree
+17,htn_yes,0.009317952408964,decision_tree,Decision Tree
+18,DI2_dg,0.0,decision_tree,Decision Tree
+19,MO4_00,0.0,decision_tree,Decision Tree
+20,O_pain,0.0,decision_tree,Decision Tree
+21,denture_use,0.0,decision_tree,Decision Tree
+22,alcohol_current,0.0,decision_tree,Decision Tree
+23,pa_aerobic,0.0,decision_tree,Decision Tree
+24,ho_incm_3cat,0.0,decision_tree,Decision Tree

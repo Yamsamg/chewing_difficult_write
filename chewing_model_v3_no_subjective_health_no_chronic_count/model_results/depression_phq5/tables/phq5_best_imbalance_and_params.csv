@@ -1,0 +1,6 @@
+outcome,model,best_imbalance_strategy,cv_best_auprc,best_params
+depression_phq5,catboost,none,0.4676948696767611,"{""model__learning_rate"": 0.01, ""model__l2_leaf_reg"": 3.0, ""model__iterations"": 300, ""model__depth"": 4}"
+depression_phq5,random_forest,none,0.45518234309873284,"{""model__n_estimators"": 400, ""model__min_samples_leaf"": 1, ""model__max_features"": ""sqrt"", ""model__max_depth"": 5}"
+depression_phq5,penalized_logistic,none,0.4516483094081911,"{""model__l1_ratio"": 0.5, ""model__C"": 1.0}"
+depression_phq5,xgboost,none,0.4511916099384594,"{""model__subsample"": 1.0, ""model__reg_lambda"": 1.0, ""model__n_estimators"": 600, ""model__min_child_weight"": 10, ""model__max_depth"": 3, ""model__learning_rate"": 0.01, ""model__colsample_bytree"": 0.7}"
+depression_phq5,decision_tree,class_weight,0.35624369831418845,"{""model__min_samples_split"": 2, ""model__min_samples_leaf"": 20, ""model__max_depth"": 7, ""model__ccp_alpha"": 0.001}"

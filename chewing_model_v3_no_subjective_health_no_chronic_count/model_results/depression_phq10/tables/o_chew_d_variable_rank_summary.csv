@@ -1,0 +1,6 @@
+outcome,model,model_label,rank,variable,aggregated_value,metric_name
+depression_phq10,penalized_logistic,Penalized Logistic Regression,13,O_chew_d,0.38689392146766777,aggregated_abs_coefficient
+depression_phq10,decision_tree,Decision Tree,10,O_chew_d,0.0,aggregated_importance
+depression_phq10,random_forest,Random Forest,5,O_chew_d,0.053070254492202304,aggregated_importance
+depression_phq10,xgboost,XGBoost,3,O_chew_d,0.071911302,aggregated_importance
+depression_phq10,catboost,CatBoost,7,O_chew_d,4.161430384396225,aggregated_importance

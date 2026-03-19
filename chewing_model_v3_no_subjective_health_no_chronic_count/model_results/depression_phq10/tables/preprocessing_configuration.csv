@@ -1,0 +1,2 @@
+numeric_features,categorical_features,numeric_imputation,categorical_imputation,cv_strategy,threshold_for_class_metrics,random_seed
+age,"sex, O_chew_d, town_t, educ_3cat, ho_incm_3cat, spouse_cohab, BM8, denture_use, O_TC_cat, O_pain, MO4_00, BM14, OR1, bmi_4cat, htn_yes, dm_yes, DI2_dg, LQ4_00, smoker_yes, alcohol_current, pa_aerobic, sleep_short, BP1",median,most_frequent,Stratified 5-fold,0.5,20260318

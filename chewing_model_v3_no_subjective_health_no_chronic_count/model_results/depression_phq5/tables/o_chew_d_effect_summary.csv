@@ -1,0 +1,11 @@
+outcome,model,feature,metric_type,metric_value
+depression_phq5,catboost,cat__O_chew_d_1.0,importance,3.5509469828748217
+depression_phq5,catboost,cat__O_chew_d_0.0,importance,2.334341089370644
+depression_phq5,decision_tree,cat__O_chew_d_1.0,importance,0.0704662031914009
+depression_phq5,decision_tree,cat__O_chew_d_0.0,importance,0.0
+depression_phq5,penalized_logistic,cat__O_chew_d_1.0,coefficient,0.1678733015474107
+depression_phq5,penalized_logistic,cat__O_chew_d_0.0,coefficient,-0.2201827478996632
+depression_phq5,random_forest,cat__O_chew_d_0.0,importance,0.0451122758062723
+depression_phq5,random_forest,cat__O_chew_d_1.0,importance,0.0377956594619958
+depression_phq5,xgboost,cat__O_chew_d_1.0,importance,0.04668213
+depression_phq5,xgboost,cat__O_chew_d_0.0,importance,0.0401602

@@ -1,0 +1,11 @@
+# Raw source data
+HN20_ALL.csv
+HN22_ALL.csv
+HN24_ALL.csv
+HN20_ALL.sav
+HN22_ALL.sav
+HN24_ALL.sav
+
+# Python cache
+__pycache__/
+*.py[cod]
